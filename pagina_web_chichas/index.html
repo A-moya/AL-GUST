@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chichas AL_GUST</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Este es el logo de la chicha -->
+    <header>
+      <img src="IMG/logo.png" alt="Logo de la chichas" style="width: 200px; height: auto";>
+    </header>
+
+  <div class="slider-centro">
+    <div class="slider-imagenes" id="slider-track">
+      <img src="IMG/chicha1.jpg" alt="Chicha 1" width= 50% height= 100% />
+      <img src="IMG/chicha2.jpg" alt="Chicha 2" />
+      <img src="IMG/chicha3.jpg" alt="Chicha 3" />
+    </div>
+    <button class="btn-slider prev" onclick="moverSlide(-1)">❮</button>
+    <button class="btn-slider next" onclick="moverSlide(1)">❯</button>
+  </div>
+
+
+        <h1 class="Titulo">Haz Tu Pedido</h1>
+
+        <h3>Confirma Tus Datos</h3>
+
+        <div class="Datos_de_usuario">
+          <div class="campo">
+              <label for="nombre">Nombre:</label>
+              <input type="text" id="nombre" class="input_uniforme" placeholder="Escribe tu nombre">
+        </div>
+
+        <div class="campo">
+          <label for="Direccion">Dirección:</label>
+          <input type="text" id="Direccion" class="input_uniforme" placeholder="Escribe tu dirección">
+        </div>
+        <div class="campo">
+          <label for="Telefono">Teléfono:</label>
+          <input type="text" id="Telefono" class="input_uniforme" maxlength="10" placeholder="Ej: 3001234567" inputmode="numeric" required placeholder="Escribe tu teléfono">
+        </div>
+    
+<section>
+  <!-- Aqui se elige el vaso de 9 Oz -->
+  <h2 class="Tamaño">1. Elige el tamaño del vaso</h2>
+      <div class="options_vasos">
+        <div class="vaso_9_Oz">
+          <label><input type="checkbox" name="producto" class="vasos-chekbox" value="vaso_9_oz" data-price="4000">9 Oz ($4000)</label>
+            <button class="btn-anadir" addEventListener>
+              <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z"/>
+              </svg>
+            </button>
+
+            <button class="btn-restar" addEventListener >
+              <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M3 8a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9A.5.5 0 0 1 3 8z"/>
+              </svg>
+            </button>
+
+              <input type="number" class="cantidad" value="1" min="1" readonly>
+        </div>
+
+        <!-- Aqui se elige el vaso de 12 Oz -->
+        <div class="vaso_12_Oz">
+          <label><input type="checkbox" name="producto" class="vasos-chekbox" value="vaso_12_Oz" data-price="5000"> 12 Oz ($5000)</label>
+            <button class="btn-anadir" addEventListener>
+              <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z"/>
+              </svg>
+            </button>
+
+            <button class="btn-restar" addEventListener>
+              <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M3 8a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9A.5.5 0 0 1 3 8z"/>
+              </svg>
+            </button>
+
+              <input type="number" class="cantidad" value="1" min="1" readonly>
+        </div>
+      
+    <!-- Aqui se elige el vaso de 16 Oz -->
+      <div class="vaso_16_Oz">
+          <label><input type="checkbox" name="producto" class="vasos-chekbox" value="vaso_16_Oz" data-price="6000"> 16 Oz ($6000)</label>
+          <button class="btn-anadir" addEventListener>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z"/>
+            </svg>
+          </button>
+          <button class="btn-restar" addEventListener>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
+          <path d="M3 8a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9A.5.5 0 0 1 3 8z"/>
+        </svg>
+      </button>
+
+        <input type="number" class="cantidad" value="1" min="1" readonly>
+      </div>
+      </div>
+</section>
+
+          <h2>2. Agrega toppings</h2>
+
+
+            <!--Toppings por categoria (salsas)-->
+          <div class="categoria_de_toppings">
+            <div class="encabezado_categoria" onclick="toggleCategoria(this)">
+              <img src="IMG/icono_salsas.jpg" alt="Salsas" class="icono-categoria">
+                <h3>Salsas</h3>
+                <span class="flecha">⯆</span>
+            </div>
+              <div class="toppings-grid">
+                <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Esencia Kola" data-price="1000"> Esencia Kola (+$1000)</label></div>
+                <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Salsa de Chocolate" data-price="1500"> Salsa de Chocolate (+$1500)</label></div>
+                <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Salsa de Fresa " data-price="1000"> Salsa de Fresa (+$1000)</label></div>
+                <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Salsa de Arequipe" data-price="1000"> Salsa de Arequipe (+$1000)</label></div>
+                <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Leche Condensada" data-price="1000"> Leche Condensada (+$1000)</label></div>
+              </div>
+          </div>
+
+
+            <!--(Galletas y chocolates)-->
+
+          <div class="categoria_de_toppings">
+            <div class="encabezado_categoria" onclick="toggleCategoria(this)">
+              <img src="IMG/icono_galletas.jpg" alt="galletas y salsas" class="icono-categoria">
+                <h3>Galletas & Chocolates</h3>
+                <span class="flecha">⯆</span>
+            </div>
+              <div class="toppings-grid">
+                <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Ponque Gala" data-price="1500"> Ponque Gala (+$1500)</label></div>
+                <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Jumbo" data-price="2000"> Jumbo (+$2000)</label></div>
+                <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Chocolatina Jet" data-price="1500"> Chocolatina Jet (+$1500)</label></div>
+                <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Cocosette" data-price="1500"> Cocosette (+$1500)</label></div>
+                <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="M&M" data-price="4000"> M&M (+$4000)</label></div>
+                <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Mr Brownie" data-price="3000"> Mr Brownie (+$3000)</label></div>
+                <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Chocorramo" data-price="1500"> Chocorramo (+$1500)</label></div>
+                <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Galleta Oreo" data-price="1500"> Galleta Oreo (+$1500)</label></div>
+                <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Galletas Ducales" data-price="1000"> Galletas Ducales (+$1000)</label></div>
+                <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Minichips" data-price="1000"> Minichips (+$1000)</label></div>
+                <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Milo" data-price="2000"> Milo (+$2000)</label></div>
+              </div>
+          </div>
+
+                      <!--(Cereales y extras)-->
+
+          <div class="categoria_de_toppings">
+            <div class="encabezado_categoria desplegable" onclick="toggleCategoria(this)">
+              <img src="IMG/icono_cereales_y_extras.jpg" alt="cereales y extras" class="icono-categoria">
+              <h3>Cereales & Extras</h3>
+              <span class="flecha">⯆</span>
+            </div>
+            <div class="toppings-grid">
+              <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Chips de Colores" data-price="1500"> Chips de Colores (+$1500)</label></div>
+              <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Frutos Rojos" data-price="3000"> Frutos Rojos (+$3000)</label></div>
+              <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Quipitos" data-price="1000"> Quipitos (+$1000)</label></div>
+              <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Masmelos" data-price="1000"> Masmelos (+$1000)</label></div>
+              <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Zucaritas" data-price="1500"> Zucaritas (+$1500)</label></div>
+              <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Froot Loops" data-price="1500"> Froot Loops (+$1500)</label></div>
+              <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Choco Krispis" data-price="1500"> Choco Krispis (+1500)</label></div>
+              <div class="topping-item"><label><input type="checkbox" name="topping" class="topping-checkbox" value="Piazza" data-price="1500"> Piazza (+$1500)</label></div>
+            </div>
+          </div>
+
+          <!--Resumen de pedido y agregar carrito-->
+
+        <button id="agregarCarrito" type="button">Agregar al carrito</button>
+
+        <h3>🛒 Carrito de pedidos:</h3>
+        <ul id="carrito" style="color: white;"></ul>
+
+    <div class="resumen_pedido">
+      <section>
+      <h2>3. Total Del Pedido</h2>
+      <p id="summary"><b></p>
+      <button type="button" id="confirm">Confirmar pedido</button>
+    </section>
+    </div>
+    
+  
+
+  <script src="app.js"></script> 
+
+
+</body>
+</html>
